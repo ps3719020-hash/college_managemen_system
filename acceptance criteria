@@ -1,0 +1,25 @@
+Acceptance criteria (Given–When–Then)
+1. customer registraction
+Given: the customer is on the registration page
+When: the customer enters valid details  and click the register buttoin
+Then: a new customer account should be created succefully
+2. customer login
+Given: the customer has an existing account
+When: the customer enters a valid username and password
+Then: the customer should log in successfully
+3. search product
+Given:the customer is on the shopping website
+When:the customer entrs a product name in the search bar
+Then: related products should be displayed
+4. Add to cart
+Given: the customer has selected a product
+When: the customer clicks on the add to card button
+Then: the selected product should be added to the cart
+5.online pyment
+Given: the customer has added product to cart
+When:the customer make a successful online payment
+Then: the order should be confirmed successfully
+6. Order tracking
+Given:the customer has placed an order
+When:the customer open the order tracking 
+Then: the current order status should be displyed
